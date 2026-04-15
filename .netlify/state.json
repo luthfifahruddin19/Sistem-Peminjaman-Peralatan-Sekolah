@@ -1,0 +1,20 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Blitar",
+			"country": {
+				"code": "ID",
+				"name": "Indonesia"
+			},
+			"subdivision": {
+				"code": "JI",
+				"name": "East Java"
+			},
+			"timezone": "Asia/Jakarta",
+			"latitude": -8.0982,
+			"longitude": 112.165,
+			"postalCode": "66126"
+		},
+		"timestamp": 1775792350939
+	}
+}

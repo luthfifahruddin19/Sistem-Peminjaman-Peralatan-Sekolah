@@ -1,0 +1,20 @@
+
+
+/nusa-Inventarisasi/
+├── api/
+│   ├── cors.php
+│   ├── insert.php
+│   ├── database.php (koneksi DB)
+|   ├── api_get.php
+│   ├── api_insert.php
+│   ├── api_update.php
+│   └── api_delete.php
+├── assets/
+│   └── js/
+│       └── api.js
+│       ├── main.js (logika utama)
+│       ├── form-handler.js (handle form)
+        └── utils.js
+    ├── css/
+│       └── style.css (untuk styling custom)
+└── index.html

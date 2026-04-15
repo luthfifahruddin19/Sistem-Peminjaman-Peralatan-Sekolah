@@ -1,0 +1,1 @@
+{"borrower_name":"lupi cah ","committee":"sdfg","event_name":"kataman","purpose":"dfyk","location":"shalatan","peralatan":[{"nama_peralatan":"mic","jumlah":1}]}
